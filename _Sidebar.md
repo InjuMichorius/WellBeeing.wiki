@@ -1,2 +1,4 @@
-**Design**
-[🖌Custom Canvas](https://github.com/InjuMichorius/WellBeeing/wiki/Custom-canvas)
+# Research
+
+🖌[Custom Canvas](https://github.com/InjuMichorius/WellBeeing/wiki/Custom-canvas)
+
